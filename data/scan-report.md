@@ -1,32 +1,32 @@
-# Scan Report — 2026-11-23
+# Scan Report — 2026-11-30
 
 ## Source Results
 
 | Source | Skills Found | Duration | Status |
 |--------|-------------|----------|--------|
-| Anthropic Official Skills | 19 | 4.7s | ✅ |
-| Claude Skills Collection | 1 | 5.7s | ✅ |
-| GetSkill Community | 159 | 47.4s | ✅ |
+| Anthropic Official Skills | 19 | 3.9s | ✅ |
+| Claude Skills Collection | 1 | 5.5s | ✅ |
+| GetSkill Community | 159 | 48.0s | ✅ |
 | Awesome Claude Skills (ComposioHQ) | 178 | 0.5s | ✅ |
-| GitHub Topic: claude-skills | 433 | 157.3s | ✅ |
-| AITMPL | 0 | 0.3s | ✅ |
-| Skills.sh | 89 | 0.6s | ✅ |
+| GitHub Topic: claude-skills | 366 | 127.7s | ✅ |
+| AITMPL | 0 | 0.2s | ✅ |
+| Skills.sh | 101 | 0.6s | ✅ |
 | Extra Repos | 2 | 2.8s | ✅ |
-| **Total** | **881** | **219.3s** | |
+| **Total** | **826** | **189.1s** | |
 
 ## Dedup Summary
 
-- Raw: 881
-- Canonical (unique): 783
-- Duplicates: 98
+- Raw: 826
+- Canonical (unique): 716
+- Duplicates: 110
 
 ## By Category
 
-- **Design**: 216
-- **Web Development**: 104
-- **Document Processing**: 97
-- **Data & Analysis**: 77
-- **Coding Assistance**: 77
+- **Design**: 183
+- **Document Processing**: 88
+- **Web Development**: 88
+- **Data & Analysis**: 74
+- **Coding Assistance**: 71
 - **DevOps**: 59
 - **Automation**: 50
 - **Other**: 43
