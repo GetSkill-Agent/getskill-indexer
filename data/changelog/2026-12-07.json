@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "added": [
+    "paperclip-lite",
+    "wait-what",
+    "improve-codebase-architecture",
+    "pr",
+    "animation-performance",
+    "break-ui",
+    "scaffold-exercises",
+    "perfect-docs",
+    "software-factory",
+    "fix-layout-shift",
+    "extract-taste",
+    "cloudflare-one",
+    "frameworks-on-cloudflare",
+    "cloudflare-app-bootstrap",
+    "workers-profiling",
+    "gateway-workers",
+    "artifacts"
+  ],
+  "removed": [
+    "migrate-to-shoehorn",
+    "to-prd",
+    "to-issues",
+    "tdd",
+    "setup-matt-pocock-skills",
+    "find-animation-opportunities",
+    "choreograph",
+    "pick-ui-library",
+    "gestures",
+    "learn-taste",
+    "higgsfield-youtube-thumbnail",
+    "higgsfield-soul-id",
+    "higgsfield-faceless-video",
+    "higgsfield-video-explainer",
+    "remove-animations",
+    "higgsfield-brandkit",
+    "higgsfield-websites",
+    "higgsfield-marketplace-cards"
+  ],
+  "total": 825
+}
